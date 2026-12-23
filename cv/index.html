@@ -1,1 +1,710 @@
-<!-- temp -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodel Marañon — Front-end Engineer | Portfolio &amp; Curriculum Vitae</title>
+  <meta name="description" content="Personal portfolio and curriculum vitae of Rodel Marañon — Front-end Engineer at Phixer with 18+ years blending modern frontend engineering (React, Next.js, TypeScript, Tailwind CSS) and creative UI/UX design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Decorative background arcs echoing the BarrioVibe reference poster -->
+  <div class="bg-arc bg-arc--top-right" aria-hidden="true"></div>
+  <div class="bg-arc bg-arc--bottom-left" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Rodel Marañon Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="6.5" height="20" rx="3.25" fill="currentColor" />
+            <circle cx="7.25" cy="29" r="3.5" fill="currentColor" />
+            <path d="M15 11.5C15 10.67 15.67 10 16.5 10H22C27.25 10 31.5 14.25 31.5 19.5C31.5 24.75 27.25 29 22 29H15.5V22.5H22C23.66 22.5 25 21.16 25 19.5C25 17.84 23.66 16.5 22 16.5H15V11.5Z" fill="url(#rmGrad)" />
+            <defs>
+              <linearGradient id="rmGrad" x1="15" y1="10" x2="31.5" y2="29" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0B30C7" />
+                <stop offset="1" stop-color="#071D78" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Rodel Marañon</span>
+          <span class="brand-sub">PORTFOLIO &amp; CV</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation" id="primary-nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost btn-sm no-print" id="edit-toggle" aria-pressed="false" title="Edit any text directly in your browser">
+          <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="btn-label">Edit CV</span>
+        </button>
+
+        <button type="button" class="btn btn-primary btn-sm no-print" id="print-btn">
+          <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M10 3v9m0 0l-3.5-3.5M10 12l3.5-3.5M4 15.5v1A1.5 1.5 0 005.5 18h9a1.5 1.5 0 001.5-1.5v-1" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Export PDF</span>
+        </button>
+
+        <button type="button" class="nav-toggle no-print" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-editable="eyebrow">
+            ENGINEERING <span class="sep">|</span> DESIGN <span class="sep">|</span> LEADERSHIP
+          </p>
+
+          <h1 class="hero-title">
+            <span class="hero-title-ink" data-editable="name">Rodel Marañon.</span>
+            <span class="hero-title-cobalt" data-editable="tagline">Built to rise.<br />Crafted to ship.</span>
+          </h1>
+
+          <!-- Dual-tone accent bar inspired directly by the reference poster -->
+          <div class="dual-rule" aria-hidden="true">
+            <span class="dual-rule-cobalt"></span>
+            <span class="dual-rule-neutral"></span>
+          </div>
+
+          <p class="hero-role" data-editable="headline">
+            Front-end Engineer at <strong>Phixer</strong> &middot; 18+ Years in Web, UI/UX &amp; Creative Leadership
+          </p>
+
+          <p class="hero-summary" data-editable="summary">
+            Computer Engineering graduate bridging visual craft with modern frontend architecture—building crisp, user-friendly interfaces with React, Next.js, TypeScript, Tailwind CSS, and Figma across global teams and product startups.
+          </p>
+
+          <div class="hero-ctas no-print">
+            <button type="button" class="btn btn-primary btn-lg" id="hero-print-btn">
+              <span>Download Resume / PDF</span>
+              <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="https://www.linkedin.com/in/rodelmaranon/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              <span>LinkedIn Profile</span>
+              <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path d="M7 13L13 7m0 0H8m5 0v5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Snapshot Card with Ribbon Accent SVG -->
+        <aside class="hero-card reveal" aria-label="Profile snapshot">
+          <div class="hero-card-art" aria-hidden="true">
+            <!-- Abstract rising ribbon motif echoing the cobalt-trimmed curve from the reference image -->
+            <svg viewBox="0 0 360 148" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="ribbonWood" x1="0" y1="140" x2="340" y2="20" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#E7C9A9" />
+                  <stop offset="0.55" stop-color="#C88E5B" />
+                  <stop offset="1" stop-color="#B07443" />
+                </linearGradient>
+                <linearGradient id="ribbonCobalt" x1="30" y1="140" x2="340" y2="10" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#0B30C7" />
+                  <stop offset="1" stop-color="#2554F5" />
+                </linearGradient>
+              </defs>
+              <circle cx="315" cy="30" r="88" fill="#DCE6FB" opacity="0.65" />
+              <path d="M26 142C68 118 76 80 120 82C162 84 152 126 196 116C240 106 236 52 284 44C308 40 326 46 346 32" stroke="url(#ribbonCobalt)" stroke-width="6" stroke-linecap="round" />
+              <path d="M26 135C68 111 76 73 120 75C162 77 152 119 196 109C240 99 236 45 284 37C308 33 326 39 346 25" stroke="url(#ribbonWood)" stroke-width="10" stroke-linecap="round" opacity="0.88" />
+              <circle cx="346" cy="25" r="5" fill="#0B30C7" />
+            </svg>
+          </div>
+
+          <div class="hero-card-body">
+            <div class="snapshot-header">
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                Open to Opportunities
+              </span>
+              <span class="mono-meta">PH &middot; UTC+8</span>
+            </div>
+
+            <dl class="snapshot-stats">
+              <div class="stat-item">
+                <dt>Experience</dt>
+                <dd data-editable="stat-exp">18+ Years</dd>
+              </div>
+              <div class="stat-item">
+                <dt>Current Role</dt>
+                <dd data-editable="stat-org">Phixer</dd>
+              </div>
+              <div class="stat-item">
+                <dt>Degree</dt>
+                <dd>BS CompE <span class="mono-sm">'08</span></dd>
+              </div>
+              <div class="stat-item">
+                <dt>Endorsed Skills</dt>
+                <dd>42 Skills</dd>
+              </div>
+            </dl>
+
+            <div class="snapshot-contact">
+              <span class="snapshot-label">Location</span>
+              <span data-editable="location">Cebu City, Philippines</span>
+            </div>
+            <div class="snapshot-contact">
+              <span class="snapshot-label">Email</span>
+              <a href="mailto:rodel.maranon@gmail.com" class="snapshot-link" data-editable="email">rodel.maranon@gmail.com</a>
+            </div>
+            <div class="snapshot-contact">
+              <span class="snapshot-label">Phone</span>
+              <a href="tel:+639209731351" class="snapshot-link" data-editable="phone">+63 920 973 1351</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Recommendation Section -->
+    <section class="section section--tinted" id="about">
+      <div class="container about-grid">
+        <div class="about-content reveal">
+          <div class="section-heading">
+            <span class="section-kicker">01 &middot; Profile</span>
+            <h2>About Me</h2>
+          </div>
+
+          <p class="lead-text" data-editable="about-p1">
+            I thrive at the intersection of visual design and modern frontend engineering—turning complex ideas into crisp, accessible, and user-friendly web experiences.
+          </p>
+          <p class="body-text" data-editable="about-p2">
+            Since 2008, my career has evolved from systems administration and creative team leadership into directing digital brands and building production web applications at Caresharing and Phixer. With hands-on mastery of React.js, Next.js, TypeScript, Tailwind CSS, and Figma—backed by a BS in Computer Engineering from the University of San Carlos—I bring both a designer's eye and an engineer's rigor to every product I help ship.
+          </p>
+
+          <div class="pill-row" aria-label="Core focus areas">
+            <span class="focus-pill">React &amp; Next.js</span>
+            <span class="focus-pill">TypeScript &amp; Tailwind</span>
+            <span class="focus-pill">UI/UX &amp; Figma</span>
+            <span class="focus-pill">Creative Leadership</span>
+          </div>
+        </div>
+
+        <blockquote class="testimonial-card reveal">
+          <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+          <p class="quote-text">
+            Rodel is one of the best Web/Graphic Artist in out Creative Dept. Has a great eye for creativity and able to manage the team very well at the same time. Highly Recommended!
+          </p>
+          <footer class="quote-footer">
+            <div class="quote-avatar" aria-hidden="true">JP</div>
+            <div>
+              <a href="https://www.linkedin.com/in/jpartacho/" target="_blank" rel="noopener noreferrer" class="quote-author">
+                John Paul Artacho
+              </a>
+              <span class="quote-source">Senior Product Designer &amp; UI/UX Designer &middot; Worked on the same team (Apr 2012)</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">02 &middot; Career History</span>
+          <h2>Work Experience</h2>
+          <p class="section-subtitle">
+            18+ years across frontend engineering, product design, creative direction, and web development (2008 – Present).
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- 1. Phixer -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp1-role">Frontend Developer <span class="role-type">Full-time</span></h3>
+                  <p class="timeline-company">
+                    <a href="https://www.linkedin.com/company/phixer-inc" target="_blank" rel="noopener noreferrer">Phixer</a>
+                    <span class="dot-sep">&middot;</span>
+                    <span data-editable="exp1-duration">4 yrs 8 mos</span>
+                  </p>
+                </div>
+                <span class="date-badge date-badge--primary" data-editable="exp1-dates">May 2022 – Present</span>
+              </div>
+              <div class="exp-skills" aria-label="Skills applied at Phixer">
+                <span>React.js</span>
+                <span>Next.js</span>
+                <span>TypeScript</span>
+                <span>Tailwind CSS</span>
+                <span>Figma</span>
+                <span>UI Prototyping</span>
+                <span>Web Interface Design</span>
+                <span>UX / UED</span>
+                <span>Git</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Caresharing -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp2-role">Front-end Engineer</h3>
+                  <p class="timeline-company">
+                    <span data-editable="exp2-company">Caresharing</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span data-editable="exp2-duration">5 yrs 10 mos</span>
+                  </p>
+                </div>
+                <span class="date-badge date-badge--primary" data-editable="exp2-dates">Aug 2016 – May 2022</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Reminisense Corporation -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--wood" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp3-role">Creative Director</h3>
+                  <p class="timeline-company">
+                    <span data-editable="exp3-company">Reminisense Corporation</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span data-editable="exp3-duration">3 yrs</span>
+                  </p>
+                </div>
+                <span class="date-badge date-badge--wood" data-editable="exp3-dates">Jun 2014 – May 2017</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Sym.ph -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--muted" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp4-role">Designer, Front-end, Wordpress</h3>
+                  <p class="timeline-company">
+                    <span data-editable="exp4-company">Sym.ph</span>
+                  </p>
+                </div>
+                <span class="date-badge" data-editable="exp4-dates">2013 – Apr 2016</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Zylun -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--muted" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp5-role">Wordpress / Front-end Developer</h3>
+                  <p class="timeline-company">
+                    <span data-editable="exp5-company">Zylun</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span>Cebu City</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span>1 yr 5 mos</span>
+                  </p>
+                </div>
+                <span class="date-badge" data-editable="exp5-dates">Feb 2013 – Jun 2014</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Now Digital -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--wood" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp6-role">Creatives / Front-end / WP</h3>
+                  <p class="timeline-company">
+                    <span data-editable="exp6-company">Now Digital</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span>Cebu City</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span>2 yrs 11 mos</span>
+                  </p>
+                </div>
+                <span class="date-badge date-badge--wood" data-editable="exp6-dates">Aug 2010 – Jun 2013</span>
+              </div>
+              <p class="timeline-summary" data-editable="exp6-desc">
+                Branding, Corporate Identity, Website Design, CSS Front-end Dev, Wordpress, SEO
+              </p>
+            </div>
+          </article>
+
+          <!-- 7. Webxpress Inc -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--muted" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp7-role">Team Lead Web/Graphic Artist</h3>
+                  <p class="timeline-company">
+                    <span data-editable="exp7-company">Webxpress Inc</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span>3 yrs</span>
+                  </p>
+                </div>
+                <span class="date-badge" data-editable="exp7-dates">Mar 2008 – Feb 2011</span>
+              </div>
+              <p class="timeline-summary" data-editable="exp7-desc">
+                Creatives
+              </p>
+            </div>
+          </article>
+
+          <!-- 8. SKY Cable Corporation -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--muted" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-editable="exp8-role">Systems administrator</h3>
+                  <p class="timeline-company">
+                    <span data-editable="exp8-company">SKY Cable Corporation</span>
+                    <span class="dot-sep">&middot;</span>
+                    <span>5 mos</span>
+                  </p>
+                </div>
+                <span class="date-badge" data-editable="exp8-dates">Mar 2008 – Jul 2008</span>
+              </div>
+              <p class="timeline-summary" data-editable="exp8-desc">
+                Network Traffic Analysis, Server Maintenance, Configuration
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="section section--tinted" id="projects">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div class="section-heading">
+            <span class="section-kicker">03 &middot; Selected Work</span>
+            <h2>Featured Projects</h2>
+          </div>
+
+          <div class="filter-group no-print" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="product">Product</button>
+            <button type="button" class="filter-btn" data-filter="community">Platform</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="product">
+            <div class="project-top">
+              <span class="project-category">Product &middot; Now Digital</span>
+              <span class="mono-meta">May 2012 – Present</span>
+            </div>
+            <h3 class="project-title">Foodpick.me</h3>
+            <p class="project-desc">
+              We started this project to help people make food picking easy. We are an image driven food recommendation engine. At this day and age, people are driven by pictures, and we built a site that helps people decide what to eat by taunting your appetite with pictures.
+            </p>
+            <div class="project-tags">
+              <span>Visual Discovery</span>
+              <span>Web Product</span>
+              <span>Recommendation UX</span>
+            </div>
+            <div class="project-footer">
+              <a href="http://www.foodpick.me/" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>foodpick.me</span>
+                <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M7 13L13 7m0 0H8m5 0v5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="community">
+            <div class="project-top">
+              <span class="project-category project-category--wood">Platform &middot; Now Digital</span>
+              <span class="mono-meta">Jun 2011 – Present</span>
+            </div>
+            <h3 class="project-title">iTrabaho</h3>
+            <p class="project-desc">
+              Philippines SMS-based Jobsite connecting job seekers and employers via accessible mobile messaging.
+            </p>
+            <p class="project-collab">
+              Co-created with
+              <a href="https://sg.linkedin.com/in/vincentpaca" target="_blank" rel="noopener noreferrer">Vincent Paca</a>
+              &amp;
+              <a href="https://ph.linkedin.com/in/engwan" target="_blank" rel="noopener noreferrer">Heinrich Lee Yu</a>
+            </p>
+            <div class="project-tags">
+              <span>SMS Integration</span>
+              <span>Job Board</span>
+              <span>Philippines</span>
+            </div>
+            <div class="project-footer">
+              <a href="http://www.itrabaho.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>itrabaho.com</span>
+                <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M7 13L13 7m0 0H8m5 0v5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">04 &middot; Capabilities</span>
+          <h2>Skills &amp; Tooling</h2>
+          <p class="section-subtitle">
+            42 LinkedIn-listed &amp; endorsed competencies spanning modern React/Next.js engineering, UI/UX design, web platforms, and creative direction.
+          </p>
+        </div>
+
+        <div class="skills-grid skills-grid--2x2">
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Modern Frontend Engineering</h3>
+            <ul class="tag-list" data-editable="skills-frontend">
+              <li class="is-core">React.js</li>
+              <li class="is-core">Next.js</li>
+              <li class="is-core">TypeScript</li>
+              <li class="is-core">Tailwind CSS</li>
+              <li>JavaScript</li>
+              <li>HTML5</li>
+              <li>CSS3 / Advanced CSS</li>
+              <li>Responsive Design</li>
+              <li>Bootstrap</li>
+              <li>jQuery</li>
+              <li>Git</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon skill-icon--wood" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke-linejoin="round" />
+                <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>UI/UX &amp; Product Design</h3>
+            <ul class="tag-list" data-editable="skills-design">
+              <li class="is-core">Figma</li>
+              <li class="is-core">UI Prototyping</li>
+              <li class="is-core">Web Interface Design</li>
+              <li class="is-core">UX Design (UED)</li>
+              <li>User Interface Design</li>
+              <li>User Friendly Design</li>
+              <li>Web Design</li>
+              <li>Graphics</li>
+              <li>Logo Design</li>
+              <li>Corporate Identity</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="6" rx="2" />
+                <rect x="3" y="14" width="18" height="6" rx="2" />
+                <circle cx="7" cy="7" r="1" fill="currentColor" stroke="none" />
+                <circle cx="7" cy="17" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <h3>Web Platforms &amp; Backend</h3>
+            <ul class="tag-list" data-editable="skills-platforms">
+              <li class="is-core">WordPress</li>
+              <li>CMS</li>
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>AJAX</li>
+              <li>JSON</li>
+              <li>MVC</li>
+              <li>Ruby</li>
+              <li>Web Development</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon skill-icon--wood" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="6" cy="6" r="2.5" />
+                <circle cx="18" cy="6" r="2.5" />
+                <circle cx="12" cy="18" r="2.5" />
+                <path d="M8 7.5l3 8M16 7.5l-3 8M8.5 6h7" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Leadership, Growth &amp; Foundations</h3>
+            <ul class="tag-list" data-editable="skills-leadership">
+              <li class="is-core">Creative Direction</li>
+              <li class="is-core">Team Leadership</li>
+              <li>SEO</li>
+              <li>Animation</li>
+              <li>ActionScript</li>
+              <li>XHTML</li>
+              <li>Dreamweaver</li>
+              <li>Network &amp; Server Ops</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section section--tinted" id="credentials">
+      <div class="container credentials-grid">
+        <div class="reveal">
+          <div class="section-heading">
+            <span class="section-kicker">05 &middot; Education</span>
+            <h2>Academic Background</h2>
+          </div>
+
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="mono-meta">2002 – 2008</span>
+              <span class="edu-badge">DOST sa USC</span>
+            </div>
+            <h3>
+              <a href="https://ph.linkedin.com/school/university-of-san-carlos/" target="_blank" rel="noopener noreferrer">
+                University of San Carlos
+              </a>
+            </h3>
+            <p class="edu-degree" data-editable="edu-degree">BS, Computer Engineering</p>
+            <p class="edu-location">Cebu City, Philippines</p>
+          </article>
+        </div>
+
+        <div class="reveal">
+          <div class="section-heading">
+            <span class="section-kicker">06 &middot; Continuous Learning</span>
+            <h2>Licenses &amp; Certifications</h2>
+          </div>
+
+          <div class="cert-list">
+            <a class="cert-item" href="https://www.codeschool.com/courses/powering-up-with-react" target="_blank" rel="noopener noreferrer">
+              <div class="cert-info">
+                <h3>Powering Up With React</h3>
+                <p>Code School</p>
+              </div>
+              <span class="cert-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="cert-item" href="https://www.codeschool.com/courses/ruby-bits" target="_blank" rel="noopener noreferrer">
+              <div class="cert-info">
+                <h3>Ruby Bits</h3>
+                <p>Code School</p>
+              </div>
+              <span class="cert-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="cert-item" href="https://www.codeschool.com/courses/git-real" target="_blank" rel="noopener noreferrer">
+              <div class="cert-info">
+                <h3>Git Real</h3>
+                <p>Code School</p>
+              </div>
+              <span class="cert-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-art" aria-hidden="true"></div>
+          <div class="contact-copy">
+            <p class="contact-eyebrow">LET'S WORK TOGETHER</p>
+            <h2 class="contact-title">Ready to build something remarkable.</h2>
+            <p class="contact-subtitle">
+              Open to senior frontend engineering, UI/UX-focused product roles, and creative technical leadership opportunities.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <a href="mailto:rodel.maranon@gmail.com" class="contact-value contact-link" data-editable="contact-email">rodel.maranon@gmail.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Mobile</span>
+              <a href="tel:+639209731351" class="contact-value contact-link" data-editable="contact-phone">+63 920 973 1351</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Location</span>
+              <span class="contact-value" data-editable="contact-location">Cebu City, Philippines</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/rodelmaranon/" target="_blank" rel="noopener noreferrer" class="contact-value contact-link">in/rodelmaranon</a>
+            </div>
+            <div class="contact-actions no-print">
+              <button type="button" class="btn btn-white" id="copy-linkedin-btn">
+                <svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <rect x="7" y="7" width="9" height="9" rx="1.5" />
+                  <path d="M13 7V5.5A1.5 1.5 0 0011.5 4h-6A1.5 1.5 0 004 5.5v6A1.5 1.5 0 005.5 13H7" />
+                </svg>
+                <span>Copy LinkedIn URL</span>
+              </button>
+              <a href="mailto:rodel.maranon@gmail.com" class="btn btn-outline-white">
+                Send Email ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Rodel Marañon. Crafted with precision &amp; clarity.</p>
+      <p class="footer-links no-print">
+        <a href="#top">Back to top ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
